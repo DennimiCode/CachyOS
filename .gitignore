@@ -1,0 +1,7 @@
+# environment file
+.env
+
+# Editors and IDEs dirs
+.idea
+.zed
+.vscode
